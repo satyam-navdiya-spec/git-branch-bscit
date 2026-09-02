@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact & Trail Conditions | Pine Crest Eco-Trails</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; line-height: 1.6; color: #2e3d2f; }
+        header { background: #1e392a; color: white; padding: 1rem 2rem; display: flex; align-items: center; }
+        nav a { color: white; text-decoration: none; margin-left: 1rem; }
+        .container { max-width: 600px; margin: 2rem auto; padding: 0 1rem; }
+        .form-group { margin-bottom: 1.2rem; }
+        label { display: block; margin-bottom: 0.3rem; }
+        input, select, textarea { width: 100%; padding: 0.5rem; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; }
+        button { background: #1e392a; color: white; border: none; padding: 0.7rem 1.5rem; border-radius: 4px; cursor: pointer; }
+        footer { background: #1e392a; color: white; text-align: center; padding: 1rem; margin-top: 2rem; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Pine Crest Trails</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="trails.html">Trails</a>
+            <a href="packing-prep.html">Packing & Prep</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h2>Submit Trail Reports & Feedback</h2>
+        <p>Encountered a fallen tree, trail blockage, or wildlife sighting? Let our local volunteer rangers know.</p>
+
+        <form action="#" method="post">
+            <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="trail">Trail Name</label>
+                <select id="trail" name="trail">
+                    <option value="whispering-pines">Whispering Pines Loop</option>
+                    <option value="cascades-creek">Cascades Creek Trail</option>
+                    <option value="eagle-rock">Eagle Rock Summit</option>
+                    <option value="other">General Inquiry</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="message">Report / Message</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+            </div>
+
+            <button type="submit">Send Message</button>
+        </form>
+    </div>
+
+    <footer>
+        <p>&copy; Pine Crest Eco-Tourism Hub. Leave No Trace.</p>
+    </footer>
+</body>
+</html>
